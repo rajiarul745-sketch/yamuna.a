@@ -1,16 +1,15 @@
-
 /* General Styling */
 body {
   font-family: Verdana, Geneva, Tahoma, sans-serif, sans-serif;
   margin: 0;
   padding: 0;
-  background-color:light white;
+  background-color: white;
 }
 
 /* Header */
 header {
-  background-color:yellowgreen;
-  color:red;
+  background-color: blue;
+  color:blue;
   text-align: center;
   padding: 2rem 0;
   position: relative;
@@ -27,13 +26,14 @@ header {
   object-fit: cover;
   position: absolute;
   top: 75px;
+
   left: 75px;
 }
 
 /* Navigation */
 nav {
-  background-color: blue;
-  color:yellow;
+  background-color:white;
+  color: #fff;
   text-align: center;
   position: relative;
 }
@@ -52,7 +52,7 @@ nav ul li {
 
 nav ul li a {
   text-decoration: none;
-  color:orange;
+  color: #fff;
   font-weight: bold;
 }
 
@@ -61,14 +61,14 @@ nav ul li a {
   display: none;
   background: #333;
   padding: 10px;
-  color:black;
+  color: #fff;
   cursor: pointer;
   text-align: center;
 }
 
 /* Section Content */
 .section-content {
-  background-color: blueviolet;
+  background-color: #fff;
   padding: 2rem;
   margin: 1rem;
   border-radius: 20px;
